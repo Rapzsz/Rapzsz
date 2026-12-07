@@ -6,5 +6,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/nama-gif-lu.gif" width="500" alt="gif">
+  <img src="assets/Coding-In-The-Zone-GIF-by-nounish-⌐◨-◨.gif" width="500" alt="gif">
 </p>
